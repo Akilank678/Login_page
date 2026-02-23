@@ -1,0 +1,33 @@
+ @media screen and (max-width:768px) {
+        
+          .ab{
+            margin: 90px 6px;
+            padding: -0px;
+            width: 400px;
+            margin-top: 60px;
+          }
+          .mm i {
+            position: absolute;
+            top: 47%;
+            left: 80%;
+          }
+          .ll i{
+             position: absolute;
+            top: 37.5%;
+            left: 80%;
+          }
+          .tt{
+            top: 17px;
+           right: 10px;
+          }
+          .pp{
+            left: 9px;
+          }
+          body{
+            background-image: url(background.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            height: 450px;   
+       }
+}

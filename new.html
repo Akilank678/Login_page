@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+      /* ===== DOUBLE RUNNING BORDER ===== */
+        .double-running-border {
+            width: 300px;
+            height: 200px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: bold;
+            color: white;
+            position: relative;
+            background: #2a2a3a;
+            margin: 30px auto;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .double-running-border::before,
+        .double-running-border::after {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            border-radius: 23px;
+            border: 10px linear-gradient(90deg, 
+                #ff0000, #00ff00, #0000ff, 
+                #ffff00, #ff00ff, #ff0000);
+            background-size: 300% 100%;
+            z-index: -1;
+            animation: slide 3s linear infinite;
+        }
+
+        .double-running-border::after {
+            filter: blur(8px);
+            opacity: 0.7;
+            animation: slide 2s linear infinite reverse;
+        }
+
+        @keyframes slide {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 300% 0%; }
+        }
+</style>
+<body>
+     <!-- 3. Double Running Border -->
+            <div class="demo-item">
+                <div class="double-running-border">
+                    DOUBLE RUN
+                </div>
+                <!-- <h3 class="demo-title">Double Border</h3>   -->
+            </div>
+</body>
+</html>
